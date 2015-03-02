@@ -1,5 +1,5 @@
 Para importar una base de datos procederemos a abrir un ordenador virtual de Linux, pondremos la formula siguiente:
-mysql -u root -p -t < employees.sql durante un rato sigue instalando y luego vuelve a la dieccción\mysql\employees.db>, si usado la maquina virtual Bitnami daremos a dir y si es Ubuntu ls.
+mysql -u root -p -t < employees.sql durante un rato sigue instalando y luego vuelve a la dieccción\mysql\employees.db>, si usamos la máquina virtual Bitnami daremos a dir; y si es Ubuntu ls.
 
 Para entrar en MySQL:
 mysql -u root -p -t intro, luego nos pide el password donde dice:
