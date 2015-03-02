@@ -16,19 +16,16 @@ USE employees; esto es para trabajar con la base de datos de los empleados
 Database changed.
 
 SHOW TABLES; esto es para ver las tablas de la base de datos con la que se quiere trabajar.
-tables_in_employees
--
--
--
--
-SHOW FIELDS FROM employees; muestra los campos de cada departamento, cada uno la misma dirección pero cu departamento correspondiente y para mostrar todos los datos de los empleados:
+tables_in_employees.
+
+SHOW FIELDS FROM employees; muestra los campos de cada departamento, cada uno la misma dirección pero su departamento correspondiente y para mostrar todos los datos de los empleados:
 SELECT * FROM employees;
 
 SELECT COUNT(*) FROM table; para ver el número de registros de la base de datos.
 
 SELECT * FROM table LIMIT 10; para buscar hasta el límite de 10 trabajadores.
 
-SELECT * FROM table LIMIT OFFSET 45; a partir del empleado 45 lísta me 10 trabajadores
+SELECT * FROM table LIMIT OFFSET 45; a partir del empleado 45 lístame 10 trabajadores
 
 SELECT * FROM table ORDER BY last_name LIMIT 30; seleccionar empleados por apellidos hasta 30 personas.
 
@@ -42,7 +39,7 @@ SELECT DISTINCT (salary) FROM salaries; para ver los distintos salarios.
 
 SELECT DICTINCT (dept_name)FROM departments; para ver los distintos departamentos.
 
-Nombre y fecha de nacimiento de las 50 primeros empleados:
+Nombre y fecha de nacimiento de los 50 primeros empleados:
 SELECT first_name,birth_date FROM employees LIMIT 50;
 
 Para buscar un empleado por su nombre, ejem: Patricio.
