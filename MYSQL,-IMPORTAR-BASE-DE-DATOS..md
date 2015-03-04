@@ -37,13 +37,13 @@ SELECT DISTINCT(title)FROM titles; y nos lista los cargos.
 
 SELECT DISTINCT (salary) FROM salaries; para ver los distintos salarios.
 
-SELECT DICTINCT (dept_name)FROM departments; para ver los distintos departamentos.
+SELECT DISTINCT (dept_name)FROM departments; para ver los distintos departamentos.
 
 Nombre y fecha de nacimiento de los 50 primeros empleados:
 SELECT first_name,birth_date FROM employees LIMIT 50;
 
-Para buscar un empleado por su nombre, ejem: Patricio.
-SELECT*FROM employees WHERE first_name='Patricio' ORDER BY last_name,
+Para buscar un empleado por su nombre, ejem:'Patricio'.
+SELECT*FROM employees WHERE first_name='Patricio' ORDER BY last_name;
 
 
 
